@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>I'm Sorry</title>
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 50px;
+        }
+        .card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            display: inline-block;
+        }
+        h1 {
+            color: #ff4d4d;
+            font-size: 48px;
+        }
+        p {
+            font-size: 20px;
+            color: #555;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            background: #ff4d4d;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        a:hover {
+            background: #e60000;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>I'm Sorry 💔</h1>
+        <p>I didn’t mean to hurt you. Please forgive me.</p>
+        <a href="https://your-link-here.com">Click Here</a>
+    </div>
+</body>
+</html>
